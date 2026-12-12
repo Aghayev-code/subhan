@@ -1,0 +1,13 @@
+{
+  "name": "ORIGIN ACADEMY",
+  "short_name": "ORIGIN",
+  "lang": "az",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#9E1B32",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "FELİSA — Kosmetika və Salon Malları",
+  "short_name": "FELİSA",
+  "lang": "az",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#FDF8FD",
+  "theme_color": "#B81D9C",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

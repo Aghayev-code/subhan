@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html lang="az"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Masaj və Rahatlıq Lounge – Bakı, Nəriman Nərimanov | Gecə 02:00-a qədər</title>
 <meta name="description" content="Bakıda premium masaj və rahatlıq lounge. Masaj xidmətləri, çay, qəlyan, hamam və duş. Hər gün saat 02:00-a qədər açıqdır. WhatsApp ilə rezervasiya edin.">
@@ -95,10 +97,10 @@ html{-webkit-text-size-adjust:100%}.w{width:min(1160px,100% - 40px - env(safe-ar
 <section id="rezervasiya"><div class="w"><div class="eye rv">Rezervasiya</div><h2 class="rv">İstirahətinizə Bir Addım Qaldı</h2><p class="sub rv">Xidmətlərinizi seçin, uyğun vaxtı müəyyənləşdirin və rezervasiyanızı tamamlayın.</p>
 <div class="bk"><div class="pn rv"><h3>Seçilmiş xidmətlər</h3><div id="bl"></div><div class="tot"><span class="em">Təxmini cəmi</span><b id="bt">0 AZN</b></div><a href="#xidmetler" class="btn" style="margin-top:18px">Xidmət əlavə et</a></div>
 <div class="pn rv"><h3>Məlumatlarınız</h3>
-<label for="nm">Ad və soyad</label><input id="nm" autocomplete="name" placeholder="Adınız">
+<label for="nm">Ad və soyad</label><input id="nm" maxlength="60" autocomplete="name" placeholder="Adınız">
 <label for="dt">Tarix (GG/AA/İİİİ)</label><div style="position:relative"><input id="dt" inputmode="numeric" maxlength="10" placeholder="DD/MM/YYYY" autocomplete="off" style="padding-right:56px"><button type="button" id="cal" aria-label="Təqvimi aç" style="position:absolute;right:6px;top:4px;width:40px;height:40px;background:none;border:0;color:var(--gold);cursor:pointer;font-size:1.2rem">📅</button><input id="dp" type="date" tabindex="-1" aria-hidden="true" style="position:absolute;right:0;bottom:0;width:1px;height:1px;min-height:0;opacity:0;pointer-events:none;padding:0;border:0"></div>
 <label>Vaxt (24 saat formatı)</label><div id="slots"></div>
-<label for="nt">Əlavə qeyd (ixtiyari)</label><textarea id="nt" rows="2" placeholder="Xüsusi istəyiniz varsa yazın"></textarea>
+<label for="nt">Əlavə qeyd (ixtiyari)</label><textarea id="nt" maxlength="300" rows="2" placeholder="Xüsusi istəyiniz varsa yazın"></textarea>
 <div class="err" id="er" role="alert"></div>
 <button class="btn gold" id="wa" style="width:100%">WhatsApp-da Rezervasiya Et</button>
 <p class="note">Sorğunuz WhatsApp vasitəsilə göndərilir. Yekun rezervasiya təsdiqdən sonra qüvvəyə minir. Qiymət təxminidir.</p></div></div></div></section>

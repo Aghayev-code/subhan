@@ -3,6 +3,8 @@
 <head>
 <script>(function(){var t=new URLSearchParams(location.search).get('tema');if(t)document.documentElement.dataset.theme=t})();</script>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BƏY Barber Club – Bakıda kişi bərbərxanası | Onlayn növbə</title>
 <meta name="description" content="BƏY Barber Club: klassik və müasir kişi saç kəsimləri, saqqal dizaynı, isti dəsmal ilə üz qırxımı. Növbəni 30 saniyəyə WhatsApp-dan tutun.">
@@ -388,7 +390,7 @@ footer{padding:34px 0 110px;border-top:1px solid var(--line);color:var(--muted);
     <form class="form rv" id="bookForm" novalidate>
       <h3>Növbə sorğusu</h3>
       <p class="sub">Qeydiyyat və ya ödəniş tələb olunmur.</p>
-      <div class="field"><label for="fName">Adınız <span style="font-weight:500;color:var(--muted)">(istəyə görə)</span></label><input id="fName" placeholder="Məs. Elvin" autocomplete="given-name"></div>
+      <div class="field"><label for="fName">Adınız <span style="font-weight:500;color:var(--muted)">(istəyə görə)</span></label><input id="fName" maxlength="40" placeholder="Məs. Elvin" autocomplete="given-name"></div>
       <div class="field"><label for="fService">Xidmət</label><select id="fService"></select></div>
       <div class="f-row">
         <div class="field"><label for="fMaster">Usta</label><select id="fMaster"></select></div>

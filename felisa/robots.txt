@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://felisa.az/sitemap.xml
+Sitemap: https://aghayev-code.github.io/subhan/felisa/sitemap.xml

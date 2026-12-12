@@ -388,10 +388,7 @@ footer{padding:34px 0 110px;border-top:1px solid var(--line);color:var(--muted);
     <form class="form rv" id="bookForm" novalidate>
       <h3>Növbə sorğusu</h3>
       <p class="sub">Qeydiyyat və ya ödəniş tələb olunmur.</p>
-      <div class="f-row">
-        <div class="field"><label for="fName">Adınız</label><input id="fName" placeholder="Məs. Elvin" autocomplete="given-name"></div>
-        <div class="field"><label for="fPhone">Telefon</label><input id="fPhone" type="tel" placeholder="050 000 00 00" autocomplete="tel" inputmode="tel"></div>
-      </div>
+      <div class="field"><label for="fName">Adınız <span style="font-weight:500;color:var(--muted)">(istəyə görə)</span></label><input id="fName" placeholder="Məs. Elvin" autocomplete="given-name"></div>
       <div class="field"><label for="fService">Xidmət</label><select id="fService"></select></div>
       <div class="f-row">
         <div class="field"><label for="fMaster">Usta</label><select id="fMaster"></select></div>
@@ -585,16 +582,13 @@ function update(){
 renderSlots();update();
 $("#bookForm").addEventListener("submit",e=>{
   e.preventDefault();
-  const name=$("#fName").value.trim(), phone=$("#fPhone").value.trim(), s=SERVICES.find(x=>x.id===$("#fService").value);
-  const digits=phone.replace(/\D/g,"");
+  const name=$("#fName").value.trim(), s=SERVICES.find(x=>x.id===$("#fService").value);
   let er="";
-  if(!name)er="Adınızı yazın.";
-  else if(digits.length<9)er="Telefon nömrəsini tam yazın (məs. 050 000 00 00).";
-  else if(!s)er="Xidmət seçin.";
+  if(!s)er="Xidmət seçin.";
   else if(!slot)er="Boş saatlardan birini seçin.";
   $("#err").textContent=er; if(er)return;
   const day=$("#fDate").selectedOptions[0].dataset.l;
-  const msg=`Salam! Növbə tutmaq istəyirəm:\n• Ad: ${name}\n• Telefon: ${phone}\n• Xidmət: ${s.name} (${s.price} ₼)\n• Usta: ${$("#fMaster").value}\n• Vaxt: ${day}, saat ${slot}`;
+  const msg=`Salam! Növbə tutmaq istəyirəm:\n${name?`• Ad: ${name}\n`:""}• Xidmət: ${s.name} (${s.price} ₼)\n• Usta: ${$("#fMaster").value}\n• Vaxt: ${day}, saat ${slot}`;
   window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
   toast("WhatsApp açılır… Mesajı göndərməyi unutmayın ✓");
 });
